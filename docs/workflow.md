@@ -1,6 +1,6 @@
 # Linux System Administration and Network Checks
 
-## 1. File Permissions
+## File Permissions
 
 - Checked file permissions using `ls -l`.
 - Set `data/events.csv` permission to `640`.
@@ -13,7 +13,7 @@ File permissions control reading, writing, and executing file contents.
 
 Directory permissions control listing directory contents, creating or deleting entries, and accessing files inside the directory.
 
-## 2. Archive Creation
+## Archive Creation
 
 Created a compressed archive using:
 
@@ -27,7 +27,7 @@ Listed archive contents using:
 tar -tzf input-data.tar.gz
 ```
 
-## 3. Network Status
+## Network Status
 
 - Network interface: enp0s3
 - IP address: 192.168.1.13
@@ -37,7 +37,7 @@ tar -tzf input-data.tar.gz
 - Traceroute: Installed
 - Traceroute test: Successfully traced the route to google.com. 
 
-## 4. System Health
+## System Health
 
 System health was checked using `df -h`, `free -h`, `uptime`, and `top`.
 
@@ -71,7 +71,7 @@ System health was checked using `df -h`, `free -h`, `uptime`, and `top`.
 - Zombie tasks: 0
 - CPU idle: 96.3%
 
-## 5. Conclusion
+## Conclusion
 
 File permissions were checked and configured. The input data was archived successfully. Network connectivity and system resource usage were also checked. The system was running normally during the check. Disk space and available memory were sufficient. CPU usage was low, and no zombie processes were detected.
 
@@ -106,8 +106,8 @@ The maximum resident memory was measured using the Linux `/usr/bin/time -v` comm
 
 | Implementation | Maximum resident memory |
 |---|---:|
-| Original implementation | [Insert value in KB] |
-| Streaming implementation | [Insert value in KB] |
+| Original implementation | 242344 KB |
+| Streaming implementation | 15788 KB |
 
 The original implementation stores all valid rows in a list. Therefore, its memory consumption increases with the number of input rows.
 
