@@ -74,3 +74,26 @@ System health was checked using `df -h`, `free -h`, `uptime`, and `top`.
 ## 5. Conclusion
 
 File permissions were checked and configured. The input data was archived successfully. Network connectivity and system resource usage were also checked. The system was running normally during the check. Disk space and available memory were sufficient. CPU usage was low, and no zombie processes were detected.
+
+## Optional Feature: Streaming CSV Processing
+
+A second log processing script named `process_logs_streaming.py` was added.
+
+Unlike the original implementation, which stores all valid CSV rows in a list, the streaming version processes each row individually.
+
+For each valid row, it updates the corresponding service statistics:
+- Total events
+- Error events
+- Sum of durations
+
+The average duration is calculated after all rows have been processed.
+
+### Memory Usage
+
+The original implementation stores all valid rows in memory, so its memory usage grows with the input file size.
+
+The streaming implementation does not store all rows. It only maintains aggregated statistics for each service, reducing memory consumption for large CSV files.
+
+### Comparison
+
+Both scripts were executed using the same input CSV file. Their summary outputs were compared to verify that they produce equivalent results.
