@@ -1,0 +1,4 @@
+﻿service,total_events,error_events,avg_duration_ms
+worker,7,2,557.1428571428571
+auth,6,2,322.5
+api,7,2,477.14285714285717
