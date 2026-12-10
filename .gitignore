@@ -31,3 +31,6 @@ Thumbs.db
 data/large_events.csv
 output/large_summary_*.csv
 output/*_memory.txt
+
+# Private ssh key 
+secret-key.txt
