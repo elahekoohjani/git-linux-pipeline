@@ -97,3 +97,18 @@ The streaming implementation does not store all rows. It only maintains aggregat
 ### Comparison
 
 Both scripts were executed using the same input CSV file. Their summary outputs were compared to verify that they produce equivalent results.
+
+## Memory Usage Comparison
+
+A CSV file containing 500,000 rows was generated to compare the memory consumption of the two implementations.
+
+The maximum resident memory was measured using the Linux `/usr/bin/time -v` command.
+
+| Implementation | Maximum resident memory |
+|---|---:|
+| Original implementation | [Insert value in KB] |
+| Streaming implementation | [Insert value in KB] |
+
+The original implementation stores all valid rows in a list. Therefore, its memory consumption increases with the number of input rows.
+
+The streaming implementation processes rows individually and stores only aggregated statistics for each service. This reduces memory usage when processing large CSV files.

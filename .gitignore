@@ -26,3 +26,8 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Large files and memory measurements used for experiments
+data/large_events.csv
+output/large_summary_*.csv
+output/*_memory.txt
